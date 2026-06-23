@@ -1,0 +1,210 @@
+/* Bahasa BErbasis Rule/Aturan. Key:Value */
+/* 2 Cara MEnambah CSS
+Internal : gunkaan <style> di html
+External : file dalambentuk .css dan saat dipanggil mengggunakan <link> */
+/* Memilih element menggunakan id. Gunakan(#) : #namaid */
+#navbar{
+    background-color: black;
+    color: aqua;
+}
+/* class : add css to different html tag. Duanakan(titik .) : .namaclass */
+.artikel1{
+    background-color: bisque;
+    text-align: center;
+}
+
+/* Multiple class, nilai dari atribut class bisa menggunakan beberapa nilai
+caranya tambahkan pemisah dgn spasi : <h2 class:namesatu namedua>*/
+.pteks{
+    text-transform:uppercase  ;
+}  
+
+ /* Selector : memeilih elemen.
+ Memilih elemen yg akan ditambahkan di css dgn tag,#id,.class.  */
+
+ /* simple selector : selector utk memilih elemen berdasarkan tag,id,class  */
+
+/* 1.type selector : seleksi element berdasarkan tag
+   2.id selector : berdasarkan id
+   3.class selector: berdasarkan class
+   4.Selector list: seleksi beberapa element sekaligus, dipisahkan dengan koma(,) */
+h2, #artikel2, .tanya2{
+    color: cadetblue;
+    text-align: end;
+}
+
+/* Combinator Selector : sesuatu yg menjelaskan relasi antar selector */
+/* 4 Combinator Selector : 
+    1.Descendant selector(space)
+    2.child selector (>)
+    3.adjacent sibiling selector(+)
+    4.general sibling selector(-) */
+
+ /*1.Descendent Selector : memilih elemen anak dari elemen yg dipilih,
+                           kita memilih semua tag p yg terdapat didalam elemen div  */
+div p{
+    background-color:chocolate;
+}
+
+/* 2.Child Selector: selector utk memilih child/anak dari elemnt yang dipilih
+                     memilih semua elemen p yg anak dari div*/
+footer > p{
+    color: white;
+    background-color: blue;
+    text-transform: capitalize;
+}
+
+/* 3.Adjacent sibling selector : memilih element setelah element yg dipilih
+                                 element harus memiliki parent yg sama*/
+section + p{
+    background-color: blueviolet;
+}
+
+/* 4.General SIbling: memilih selururh element saudara dari elemnt yang dipilih,harus memiliki parent yg sama */
+section ~ p {
+    background-color: crimson;
+}
+
+/* Atribut Selector : use atribut yg terdapat di tag html */
+/* 1.CSS[namaatribut]selector : memilih semua element a yg memiliki atribut target*/
+a[target]{
+    background-color: cyan;
+}
+
+/* 2.css[atribute="value"]selector */
+a[target="_blank"]{
+    background-color: black;
+    color: aliceblue;
+}
+
+/* 3.css[attribute~="value"]selector */
+/* contoh dibawah : memilih semua element p yg memiliki atribut tittle yg ada kata belajar */
+p[title~="belajar"]{
+    text-decoration:dotted; 
+    text-align: center;
+}
+h1{
+    background-color:blueviolet !important;
+    color: white !important;
+}
+
+/* 4.css[atribute|="value"]selector : memilih semua element p yg memilliki 
+atribut title yg memiliki value"belajar" atau "belajar" yg diikuti karakter
+<p title="belajar-yuk">dipilihr</p>
+    <p title="belajar kuy">gak dipilih </p>
+    <p title="belajar">dipilih</p> */
+
+/* 4.css[atribute^="value"]selector : memilih semua element p yg memilliki 
+atribut title yg memiliki value dimulai dengan
+<p title="belajar-yuk">dipilihr</p>
+<p title="belajar kuy">dipilih </p>
+<p title="belajar">dipilih</p>
+<p title="hayu belajar"> gak dipilih</p>  */
+
+/* 5.css[atribute$="value"]selector : memilih semua element p yg memilliki 
+atribut title yg memiliki value diakhiri dengan
+<p title="belajar-yuk">gak dipilihr</p>
+<p title="belajar kuy">gak dipilih </p>
+<p title="belajar">gak dipilih</p>
+<p title="hayu belajar">dipilih</p>  */
+
+/* 5.css[atribute*="value"]selector : memilih semua element p yg memilliki 
+atribut title yg mengandung kata "belajar"
+<p title="belajar-yuk">dipilihr</p>
+<p title="belajar kuy">dipilih </p>
+<p title="belajar">dipilih</p>
+<p title="hayu belajar">dipilih</p>  */
+
+/* Attribute selector tanpa tag : saat pake atribut selector nama atribut sebenarnya tidak wajib, jadi bisa langsung use atribut selector
+(bisa digunkaan juga pada class atau id)
+.article[title*="belajar"], ex lain [title*="belajar"] */
+
+/* color: ubah warna,biasanya pada text => nama warna/color name,hex, rgb,hsl,hsla,hwb (colorpicker.me) */
+
+/* Text alignment : mengubah rata/posisi tulisan, we can using rule : text-align 
+(left,right,center,justify(rata kanan&kiri)*/
+
+/* Text decoration : using for add line decoration to text, we can use rule : text-decoration(line,color,thickness,style)*/
+
+/* Text Transformation: mengubah upper/lowercase. Rule = text-transform*/
+
+/* Text spacing: mengatur jarak dalam text(text-indent:jarak diawal text)(lettter-spacing: mengatur jarak antar huruf)
+(line-height:mengatur jarak antar baris)(word-spacing:mengatur jarak antar kata)(white-space:mengatur bagaimana whitespace ditampilkan) */
+
+/* Text shadow: menambah efek bayangan pada text.Rule:text-shadow */
+/* text-shadow:1px 1px 2px black(#558abb)
+offset-x - offset-y - blur-radius - color */
+
+/* Font : (font-family)-(font-style)-(font-weight)-(font-size)-() */
+/* cara nambah font dari google : visit fonts.google, select your fav font,
+<link rel="stylesheet" href="https://fonts.gogleapis.com/css/family=Agbalumo">
+selector{
+font-family="Agbalumo"}  */
+
+
+/* css can  change background for each elemnt in html,
+*/
+
+/* Box MOdel : ususally use when we want mengatur tata letak/layout pada element
+setiap element di html, have box yg terdiri dari (content,padding,border,margin), debug/cek dgn inspect*/
+/* Content = isi dari element */
+/* Padding = arena transparan antara konten & boder */
+/* Border = kotak yg memiliki konten */
+/* Margin = arena paling transparan setelah border */
+
+/* SIze : we know some html element showed in block, and some in inline, but we can change the style of either element use height & width property */
+/* Padding :  top,right,bottom,left -> padding = 1em 2em 3em 40px*/
+/* Margin :  top,right,bottom,left -> margin = 1em 2px 0 auto, ketika margin saling bertemu maka akan menggunakan margin yang paling tinggi(bukan ditambah)*/
+/* Border ; (border-style).(border-color).(border-width).(border-(right,left,top,bottom)),border-left-style,border-right-width */
+/* Border radius : mengubah putaran ujung boder, paddingnya otomatis ngikut */
+/* MIn & Max : when we add size to element, sometimes we want menentukan min & max dari size element*/
+/* MIn Size : min-height(minimal tinggi) , min-width(minimal lebar) */
+/* Max Size : max-height(maximal tinggi) , max-width(maximal lebar) */
+
+/* Outline : mirip boder, lokasinya berada setelah border, bedanya outline tidak mengambil area dari box, sehinga tdk mengganggu layout */
+
+/* backgroun-image :url("url kamu")  */
+/* Gradient = background-image : linear-gradient(cssgradient.io)   */
+/* opacity:(1-0,6-0,3-0,1) mengatur transparansi element html */
+/* value length  */
+
+/* writing-mode:(horizontal-(tb),(vertical-(lr,rl) = cara membaringkan text */
+
+/* overflow :visible(default),hidden(disembunyikan),scroll(ada scrollnya),auto(normal, kalo kelebihan ada scrollnya) 
+kontent text melebihi ukuran dari box element */
+
+/*selector::pseudo-element: */
+/* selector:pesudo-classes */
+/* link = a:pseudo-class = pseudo classes pada tag <a> html */
+
+/* property yg digunakan untuk mengubah list = 
+1.list-style-type:value
+2.list-style-image:url("")
+3.list-style-position:
+4.list-style: shortcut nya */
+
+/* mengatur border pada table gunakan pada tag table,tr,th,td.Gunakan width & height utk mengatur ukuran tablenya
+gunakan text-align atau writing-mode utk mengatur posisi text nya
+border-collapse: menghilangkan jarak pada tiap kolom/gunakan padding aja*/
+
+/* khusus form ada pseudo-classes untuk inputnya */
+/* content: property utk mengubah isi dari element,hanya bisa image, kalau text hrs add pseudo element biasanya ditambah pseudo-element */
+
+/* counter-set : membuat penomoran tanpa harus secara manual.
+counter-increment(menaikan counter)
+counter-reset(melakukan reset counter)
+function counter() => utk mengambil nilai counter */
+
+/* filter : menambahkan filter di element html(blur,contras,blur-shadow, etc) semuanya difilter box modelnya  */
+
+
+/* @import url => mengambil kode css dari external, selain tag<link>, diletakan paling atas */
+
+/* Cascade :  USer Agent(web browser),Author Style Sheet(style sheet yg udah jadi, kek tailwind/css),User Stylesheet(yg kita buat sendiri stylesheet nya) 
+web browser membacanya sesuai urutan diatas, urutan posisi yg paling akhir yang menang.Misal di user agent pake color:biru,di author merah,di user hijau, maka yg menang/dibaca utama si user(hijau)*/
+
+/* !important(diletakan di belakang value+per property) : semua kode css mandapatkan prioritas normal, nah !important membuat sebuah aturan/kode itu menjadi penting
+but tidak flexible, cz us tdk bisa mengubah propertinya lagi, alternatifnya pake @layer */
+
+/* @layer(fitur css cascade) : posisi layer bisa diurutkan sesuai yg kita mau, kita bisa mengubah ubah posisinya, tanpa hrs pake !important lagi
+ @layer pertama, kedua : yang di jalankan yg kedua dulu*/

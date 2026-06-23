@@ -1,0 +1,17 @@
+@layer a{
+        h1{
+            background-color: green;
+        }
+        h1:hover{
+            color: white;
+        }
+    }
+
+    @layer b{
+        h1{
+            background-color: brown;
+        }
+        h1:hover{
+            color: blue;
+        }
+    }
